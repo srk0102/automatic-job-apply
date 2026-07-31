@@ -1,0 +1,75 @@
+{
+  "_instructions": "Copy to profiles/<name>.json and fill in. Each profile runs in its own Chrome with its own answer cache. Put the matching resume at data/resume-<name>.pdf.",
+
+  "personal": {
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "email": "jane@example.com",
+    "phone": "5551234567",
+    "phone_country_code": "+1",
+    "street": "123 Example St",
+    "city": "San Francisco",
+    "state": "California",
+    "zipcode": "94105",
+    "country": "United States"
+  },
+
+  "links": {
+    "linkedin_url": "https://www.linkedin.com/in/example",
+    "github_url": "https://github.com/example",
+    "portfolio_url": "https://example.com",
+    "website": "https://example.com"
+  },
+
+  "current_employer": "Example Corp",
+  "current_title": "Senior Software Engineer",
+
+  "work_authorization": {
+    "authorized_to_work": true,
+    "requires_sponsorship": false,
+    "us_citizenship_status": "U.S. Citizen"
+  },
+
+  "compensation": {
+    "years_experience": 5,
+    "expected_salary_usd": 180000,
+    "notice_period_days": 0
+  },
+
+  "education": {
+    "level": "master",
+    "degree": "Master of Science, Computer Science",
+    "school": "Example University",
+    "graduation_year": 2020
+  },
+
+  "diversity": {
+    "gender": "decline",
+    "ethnicity": "decline",
+    "disability_status": "decline",
+    "veteran_status": "decline"
+  },
+
+  "skills": [
+    "Python", "TypeScript", "React", "Node.js", "PostgreSQL",
+    "AWS", "Docker", "Kubernetes", "FastAPI", "GraphQL"
+  ],
+
+  "summary": "Software engineer with 5 years building and shipping production web services end to end.",
+
+  "target_roles": [
+    "Software Engineer", "Backend Engineer", "Full Stack", "Python Engineer"
+  ],
+
+  "blacklist_companies": [],
+
+  "blacklist_title_words": [
+    "Security Clearance", "Cobol", "Mainframe", "SAP"
+  ],
+
+  "_optional": {
+    "boards": "Watch your own companies: {\"greenhouse\": [\"stripe\"], \"ashby\": [\"openai\"]}. Omit to use the shared list.",
+    "same_person_as": "Only for a SECOND profile of the SAME human (e.g. a different email). Pools history so one job never gets two applications. Leave out for a different person.",
+    "resume_path": "Absolute path to a resume, if not using data/resume-<name>.pdf."
+  }
+}

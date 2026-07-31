@@ -1,0 +1,33 @@
+# ── secrets ───────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+
+# ── personal data ─────────────────────────────────────────────────────────────
+# Everything below identifies a real person. None of it belongs in a repo.
+
+# Profiles: name, email, phone, home address, work authorisation.
+# The template is the only one tracked — it holds no real data.
+profiles/*.json
+!profiles/_template.json
+profile.json
+
+# Chrome working directories. These are COPIES OF REAL COOKIES AND LOGIN DATA —
+# publishing one hands over live sessions for every site you are signed in to.
+data/chrome-*/
+
+# Resumes, cached answers written in your voice, and application history.
+data/
+!data/.gitkeep
+
+
+# ── build / local ─────────────────────────────────────────────────────────────
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+*.log
+node_modules/
